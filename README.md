@@ -6,6 +6,7 @@
 [![codecov](https://codecov.io/gh/o3co/py.hocon/branch/main/graph/badge.svg)](https://codecov.io/gh/o3co/py.hocon)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Spec conformance](https://img.shields.io/badge/spec%20corpus-100%25-brightgreen.svg)](docs/spec-compliance.md)
+[![HOCON conformance](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/o3co/py.hocon/hocon-badge/hocon.json)](https://github.com/o3co/py.hocon/actions/workflows/hocon-conformance.yml)
 
 A [Lightbend HOCON specification](https://github.com/lightbend/config/blob/main/HOCON.md)
 parser for Python. Hand-written lexer, recursive-descent parser, and a typed `Config`
